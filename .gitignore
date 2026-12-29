@@ -1,0 +1,29 @@
+# Publish only service sources, tests, deployment files and documentation.
+*
+!/.gitignore
+!/.gitattributes
+!/.dockerignore
+!/Dockerfile
+!/README.md
+!/requirements-service.txt
+
+!/service/
+!/service/*.py
+!/service/entrypoint.sh
+!/service/README.md
+
+!/tests/
+!/tests/test_*.py
+
+# Keep the snapshot (possibly a nested Git repo) ignored.
+# Only the already tracked model/README.markdown belongs in this repository.
+/model/
+
+# Local credentials, including Python configuration modules.
+*.env
+.env*
+*.key
+*.pem
+*secret*
+*credential*
+config.py
